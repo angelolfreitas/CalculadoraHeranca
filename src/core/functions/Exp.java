@@ -1,10 +1,9 @@
 package core.functions;
 
-import core.base.Calculator;
-import core.interfaces.TaylorAbstraction;
 
-public class Exp  extends Calculator
-        implements TaylorAbstraction{
+import core.base.Calculator;
+
+public class Exp  extends Calculator{
 
     public Exp(double a) {
         super(a,  0);

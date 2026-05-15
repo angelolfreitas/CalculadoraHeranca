@@ -1,11 +1,9 @@
 package core.functions;
 
 import core.base.Calculator;
-import core.interfaces.TaylorAbstraction;
 
 public class Tan
-        extends Calculator
-        implements TaylorAbstraction {
+        extends Calculator{
     public Tan(double a) {
         super(a, 0);
     }

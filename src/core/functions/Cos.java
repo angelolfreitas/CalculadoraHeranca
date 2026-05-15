@@ -1,11 +1,9 @@
 package core.functions;
 
 import core.base.Calculator;
-import core.interfaces.TaylorAbstraction;
 
 public class Cos
-        extends Calculator
-        implements TaylorAbstraction {
+        extends Calculator {
     public Cos(double a) {
         super(a, 0);
     }

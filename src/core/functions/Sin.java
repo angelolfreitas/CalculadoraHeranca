@@ -1,11 +1,9 @@
 package core.functions;
 
 import core.base.Calculator;
-import core.interfaces.TaylorAbstraction;
 
 
-public class Sin  extends Calculator
-        implements TaylorAbstraction{
+public class Sin  extends Calculator{
 
     public Sin(double a) {
         super(a, 0);
